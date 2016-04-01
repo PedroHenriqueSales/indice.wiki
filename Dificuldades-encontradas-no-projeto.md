@@ -12,4 +12,17 @@ Durante a realização do projeto de Grails foram relatados os seguintes erros e
 > * [Outra "solução" que não funcionou ](http://stackoverflow.com/questions/18794573/objc10012-class-javalaunchhelper-is-implemented-in-both-libinstrument-dyl)
 
 
-Os erros provocados por estes dois problemas compremeteram inteiramente que o projeto fosse desenvolvido por metade da equipe. A solução teria sido resolvida e o erro mitigado com a instalação de uma máquina virtual, que tb não funcionou da forma esperada. 
+Os erros provocados por estes dois problemas compremeteram inteiramente o desenvolvido do projeto por metade da equipe. A solução teria sido resolvida e o erro mitigado com a instalação de uma máquina virtual, que tb não funcionou da forma esperada. 
+
+Consequentemente, a funcionalidade e complexidade do problema imaginado inicialmente foi reduzida por ter sido desenvolvida por metade da equipe. Esta ainda encontrou vários problemas relacionados ao Grails e ao MySQL, que ocasionou em uma dedicação de tempo muito grande na resolução destes. 
+
+Um grande problema presente no desenvolvimento foi a incompatibilidade da versão 3.x do Grails com grande parte dos pluguins planejados para compor a aplicação, além da escassez de material de apoio para tal versão. 
+Inicialmente, muitas horas foram perdidas na tentativa de utilizar o framework Bootstrap na aplicação, que acabou sendo descartado pelo curto tempo. 
+Também encontrou-se grande dificuldade para a utilização da ferramenta Google Charts, para geração de gráficos, pois para a versão 3.x, a declaração de dependências e plugins no projeto Grails ficou um tanto confusa, sendo agravada pela reduzida documentação encontrada. Porém, após esforços, a ferramenta funcionou no projeto.
+Uma outra dificuldade encontrada foi referente à um bug presente no MySQL, onde, após algumas alterações no código e no banco, as alterações de tabela passaram a dar erro, devido a ausência de referência às FK :
+__> ERROR org.hibernate.tool.hbm2ddl.SchemaExport - HHH000389: Unsuccessful: alter table endereco drop foreign key FK_n9k2xt758al88wmlnwemyfndq__
+__> ERROR org.hibernate.tool.hbm2ddl.SchemaExport - Table 'indicedatabase.endereco' doesn't exist__
+ 
+http://stackoverflow.com/questions/23858953/grails-2-4-and-hibernate4-errors-with-run-app
+
+Desta forma, a execução do projeto foi comprometida, permitindo a implementação de uma ínfima parte do projeto planejado. 
