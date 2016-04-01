@@ -3,7 +3,7 @@ Durante a realização do projeto de Grails foram relatados os seguintes erros e
 
 * Ao tentar construir uma aplicação utilizando um banco de dados no-sql, o mongodb, encontrou-se um bug ao qual não foi possível corrigir. 
 
-* * [Descrição do bug no Plugin GORM] (http://grails.github.io/grails-data-mapping/latest/mongodb/manual/guide/gettingStarted.html)
+> * [Descrição do bug no Plugin GORM] (http://grails.github.io/grails-data-mapping/latest/mongodb/manual/guide/gettingStarted.html)
 
 * Mudando o Banco de dados para MySQL, obteve-se um problema com o Java ao qual não foi possível voltar a um ambiente de desenvolvimento estável em uma das máquinas. O problema parece ser um bug meio aleatório que não atinge a todas as versões do Java e acontece em sistemas operacionais MAC OS. Segue links com a descrição do problema experienciado por outros usuários:
 
